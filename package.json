@@ -1,0 +1,9 @@
+{
+  "name": "asix-docs-site",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Builds the customer documentation site (versioned, searchable) from the ASIX repo",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "marked": "18.4.0" }
+}

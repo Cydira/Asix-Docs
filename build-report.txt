@@ -1,0 +1,157 @@
+[install] still mentions script path (check it ships with the bundle) x11
+[licensing] removed 1 internal status/"built" line(s)
+[licensing] mention of unpublished doc: portal-shell.md
+[licensing] mention of unpublished doc: product-plan.md
+[licensing] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[licensing] removed 19 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[licensing] still mentions script path (check it ships with the bundle) x5
+[upgrade-rollback] removed 1 internal status/"built" line(s)
+[upgrade-rollback] removed 1 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[backup-control] removed 1 internal status/"built" line(s)
+[backup-control] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[backup-control] removed 11 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[offsite-backup] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[offsite-backup] removed 8 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[offsite-backup] still mentions script path (check it ships with the bundle) x4
+[clickhouse-backup] mention of unpublished doc: product-plan.md
+[clickhouse-backup] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[clickhouse-backup] removed 11 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[clickhouse-backup] still mentions script path (check it ships with the bundle) x4
+[access] removed 2 internal status/"built" line(s)
+[access] mention of unpublished doc: xsiam-reference.md
+[access] removed 2 developer-only section(s) (tests, "what is built", "not proven", ...)
+[access] removed 18 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[access] still mentions private IP x2
+[access] still mentions script path (check it ships with the bundle) x3
+[tenants] removed 1 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[service-accounts] removed 1 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[audit-log] removed 3 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[compliance] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[compliance] removed 3 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[upload-data] removed 1 internal status/"built" line(s)
+[upload-data] removed 1 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[sourcetypes] removed 4 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[sourcetypes] still mentions private IP x2
+[datasets-and-edge-parsing] removed 1 internal status/"built" line(s)
+[datasets-and-edge-parsing] mention of unpublished doc: event-store.md
+[datasets-and-edge-parsing] mention of unpublished doc: parser-workers.md
+[datasets-and-edge-parsing] mention of unpublished doc: parser-workers.md
+[datasets-and-edge-parsing] mention of unpublished doc: parser-workers.md
+[datasets-and-edge-parsing] mention of unpublished doc: broker-vm.md
+[datasets-and-edge-parsing] mention of unpublished doc: parser-workers.md
+[datasets-and-edge-parsing] mention of unpublished doc: ui-identity.md
+[datasets-and-edge-parsing] removed 32 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[datasets-and-edge-parsing] still mentions script path (check it ships with the bundle) x1
+[edge-parser] removed 1 internal status/"built" line(s)
+[edge-parser] mention of unpublished doc: event-store.md
+[edge-parser] mention of unpublished doc: broker-vm.md
+[edge-parser] removed 6 developer-only sentence(s) and 4 table row(s) (test files, source paths, internal docs)
+[config-bundles] removed 1 internal status/"built" line(s)
+[config-bundles] mention of unpublished doc: broker-vm.md
+[config-bundles] mention of unpublished doc: broker-vm.md
+[config-bundles] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[config-bundles] removed 8 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[node-bundle] mention of unpublished doc: README.md
+[node-bundle] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[node-bundle] removed 6 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[node-bundle] still mentions script path (check it ships with the bundle) x4
+[broker-groups] removed 1 internal status/"built" line(s)
+[broker-groups] mention of unpublished doc: endpoints.md
+[broker-groups] mention of unpublished doc: endpoints.md
+[broker-groups] mention of unpublished doc: broker-vm.md
+[broker-groups] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[broker-groups] removed 5 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[cloud-sources] removed 1 internal status/"built" line(s)
+[cloud-sources] removed 3 developer-only section(s) (tests, "what is built", "not proven", ...)
+[wazuh-indexer] removed 1 internal status/"built" line(s)
+[wazuh-indexer] mention of unpublished doc: endpoints.md
+[wazuh-indexer] mention of unpublished doc: endpoints.md
+[wazuh-indexer] mention of unpublished doc: endpoints.md
+[wazuh-indexer] removed 11 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[wazuh-indexer] still mentions private IP x4
+[wazuh-indexer] still mentions script path (check it ships with the bundle) x15
+[endpoint-enrolment] removed 2 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[endpoint-enrolment] still mentions script path (check it ships with the bundle) x1
+[search-stages] removed 6 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[search-stages] still mentions private IP x2
+[saved-searches] removed 1 internal status/"built" line(s)
+[saved-searches] removed 2 developer-only section(s) (tests, "what is built", "not proven", ...)
+[saved-searches] removed 7 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[saved-searches] still mentions script path (check it ships with the bundle) x1
+[dashboards] removed 1 internal status/"built" line(s)
+[dashboards] mention of unpublished doc: event-store.md
+[dashboards] removed 3 developer-only section(s) (tests, "what is built", "not proven", ...)
+[dashboards] removed 5 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[reports] removed 1 internal status/"built" line(s)
+[reports] removed 4 developer-only section(s) (tests, "what is built", "not proven", ...)
+[reports] removed 5 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[cases] removed 1 internal status/"built" line(s)
+[cases] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[cases] removed 5 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[inventory] removed 13 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[lists] removed 1 internal status/"built" line(s)
+[lists] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[lists] removed 3 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[lists] still mentions private IP x2
+[lookups] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[lookups] removed 20 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[lookups] still mentions script path (check it ships with the bundle) x1
+[indicator-rules] removed 1 internal status/"built" line(s)
+[indicator-rules] removed 5 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[ioc-feeds] removed 1 internal status/"built" line(s)
+[ioc-feeds] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[ioc-feeds] removed 6 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[kev] removed 6 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[ai-search] mention of unpublished doc: xsiam-reference.md
+[ai-search] mention of unpublished doc: ai-architecture.md
+[ai-search] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[ai-search] removed 7 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[ai-search] still mentions script path (check it ships with the bundle) x1
+[ai-providers] removed 3 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[playbooks] removed 5 internal status/"built" line(s)
+[playbooks] mention of unpublished doc: engine-callback.md
+[playbooks] removed 2 developer-only section(s) (tests, "what is built", "not proven", ...)
+[playbooks] removed 13 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[playbook-editor] removed 1 internal status/"built" line(s)
+[playbook-editor] mention of unpublished doc: portal-shell.md
+[playbook-editor] mention of unpublished doc: soar-spike.md
+[playbook-editor] removed 47 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[playbook-editor] still mentions private IP x2
+[playbook-editor] still mentions script path (check it ships with the bundle) x1
+[soar-bundle] removed 1 internal status/"built" line(s)
+[soar-bundle] mention of unpublished doc: soar-spike.md
+[soar-bundle] removed 3 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[actions] removed 1 internal status/"built" line(s)
+[actions] mention of unpublished doc: automation.md
+[actions] mention of unpublished doc: engine-callback.md
+[actions] mention of unpublished doc: engine-callback.md
+[actions] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[actions] removed 8 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[actions] still mentions script path (check it ships with the bundle) x1
+[integrations] removed 2 internal status/"built" line(s)
+[integrations] mention of unpublished doc: engine-callback.md
+[integrations] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[integrations] removed 4 developer-only sentence(s) and 1 table row(s) (test files, source paths, internal docs)
+[enrichment] removed 3 internal status/"built" line(s)
+[enrichment] removed 8 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[firewall] removed 1 internal status/"built" line(s)
+[firewall] removed 7 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[dns-block] removed 1 internal status/"built" line(s)
+[dns-block] removed 5 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[identity-actions] removed 1 internal status/"built" line(s)
+[identity-actions] removed 3 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[endpoint-response] removed 1 internal status/"built" line(s)
+[endpoint-response] removed 5 developer-only sentence(s) and 3 table row(s) (test files, source paths, internal docs)
+[endpoint-response] still mentions script path (check it ships with the bundle) x1
+[content-packs] removed 1 internal status/"built" line(s)
+[content-packs] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[content-packs] removed 13 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[marketplace-feeds] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[marketplace-feeds] removed 7 developer-only sentence(s) and 1 table row(s) (test files, source paths, internal docs)
+[marketplace-feeds] still mentions personal name x1
+[marketplace-feeds] still mentions script path (check it ships with the bundle) x1
+[sigma-import] mention of unpublished doc: sigma-report.md
+[sigma-import] mention of unpublished doc: sigma-report.md
+[sigma-import] removed 1 developer-only section(s) (tests, "what is built", "not proven", ...)
+[sigma-import] removed 6 developer-only sentence(s) and 0 table row(s) (test files, source paths, internal docs)
+[sigma-import] still mentions script path (check it ships with the bundle) x2

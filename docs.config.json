@@ -1,0 +1,70 @@
+{
+  "product": "ASIX",
+  "company": "Cydira",
+  "siteUrl": "https://cydira.com",
+  "cname": "docs.cydira.com",
+  "downloadsUrl": "https://github.com/ahsan520/asix-versions/releases",
+  "supportEmail": "sales@cydira.com",
+  "intro": "Install, operate and get the most out of the ASIX SecOps platform.",
+  "sections": [
+    { "title": "Getting started", "blurb": "Install ASIX, license it and keep it running.", "pages": [
+      { "slug": "install", "title": "Install guide", "src": "scripts/release/INSTALL.txt", "desc": "Verify the download and install on an offline server." },
+      { "slug": "licensing", "title": "Licensing", "src": "docs/licensing.md", "desc": "How licenses work, limits and renewal." },
+      { "slug": "upgrade-rollback", "title": "Upgrade and rollback", "src": "docs/upgrade-rollback.md", "extract": "Customer rollback (bundle installs)", "desc": "Go back to the previous release if an upgrade goes wrong." },
+      { "slug": "backup-control", "title": "Backups", "src": "docs/backup-control.md", "desc": "Back up now, the schedule and retention." },
+      { "slug": "offsite-backup", "title": "Off-server backup copy", "src": "docs/offsite-backup.md", "desc": "Keep a second copy of backups on another machine." },
+      { "slug": "clickhouse-backup", "title": "Event data backup", "src": "docs/clickhouse-backup.md", "desc": "Back up and restore the event store." }
+    ]},
+    { "title": "Administration", "blurb": "People, tenants, keys and audit.", "pages": [
+      { "slug": "access", "title": "Users, groups and roles", "src": "docs/access.md", "desc": "Who can see and do what." },
+      { "slug": "tenants", "title": "Tenants", "src": "docs/tenants.md", "desc": "Separate customers or business units." },
+      { "slug": "service-accounts", "title": "API keys and service accounts", "src": "docs/service-accounts.md", "desc": "Let other systems call ASIX." },
+      { "slug": "audit-log", "title": "Audit log", "src": "docs/audit-log.md", "desc": "A record of who changed what." },
+      { "slug": "compliance", "title": "Compliance", "src": "docs/compliance.md", "desc": "Compliance views and evidence." }
+    ]},
+    { "title": "Collecting data", "blurb": "Get logs and endpoint data into ASIX.", "pages": [
+      { "slug": "upload-data", "title": "Upload data", "src": "docs/upload-data.md", "desc": "Load a file of events by hand." },
+      { "slug": "sourcetypes", "title": "Datasets and sourcetypes", "src": "docs/sourcetypes.md", "desc": "How each kind of log is described." },
+      { "slug": "datasets-and-edge-parsing", "title": "Parsing on the broker", "src": "docs/datasets-and-edge-parsing.md", "desc": "Datasets, sourcetypes and parsing at the edge." },
+      { "slug": "edge-parser", "title": "The edge parser", "src": "docs/edge-parser.md", "desc": "A sourcetype as a Vector program." },
+      { "slug": "config-bundles", "title": "Config bundles", "src": "docs/config-bundles.md", "desc": "Send sourcetypes to a broker." },
+      { "slug": "node-bundle", "title": "Broker and indexer bundles", "src": "docs/node-bundle.md", "desc": "Install a broker VM or indexer VM." },
+      { "slug": "broker-groups", "title": "Broker capacity and groups", "src": "docs/broker-groups.md", "desc": "Size brokers and place sources." },
+      { "slug": "cloud-sources", "title": "Cloud sources", "src": "docs/cloud-sources.md", "desc": "Collect from cloud services." },
+      { "slug": "wazuh-indexer", "title": "Central Wazuh indexer", "src": "docs/wazuh-indexer.md", "desc": "Provision and connect the endpoint indexer." },
+      { "slug": "endpoint-enrolment", "title": "Enrolling endpoints", "src": "docs/endpoint-enrolment.md", "desc": "Add machines to ASIX." }
+    ]},
+    { "title": "Investigate", "blurb": "Search, dashboards, cases and threat intelligence.", "pages": [
+      { "slug": "search-stages", "title": "Search stages", "src": "docs/search-stages.md", "desc": "Work on the rows a search returns." },
+      { "slug": "saved-searches", "title": "Saved searches", "src": "docs/saved-searches.md", "desc": "Share searches with your team." },
+      { "slug": "dashboards", "title": "Dashboards", "src": "docs/dashboards.md", "desc": "Custom dashboards, widgets and templates." },
+      { "slug": "reports", "title": "Reports and saved widgets", "src": "docs/reports.md", "desc": "Turn a search into a report." },
+      { "slug": "cases", "title": "Cases", "src": "docs/cases.md", "desc": "Track an investigation from alert to close." },
+      { "slug": "inventory", "title": "Assets", "src": "docs/inventory.md", "desc": "Machines and other assets ASIX knows about." },
+      { "slug": "lists", "title": "Lists", "src": "docs/lists.md", "desc": "Allow lists, block lists and watch lists." },
+      { "slug": "lookups", "title": "Lookup files", "src": "docs/lookups.md", "desc": "Add context to events." },
+      { "slug": "indicator-rules", "title": "Indicator rules", "src": "docs/indicator-rules.md", "desc": "Match events to indicators." },
+      { "slug": "ioc-feeds", "title": "IOC feeds", "src": "docs/ioc-feeds.md", "desc": "Import indicator feeds on a schedule." },
+      { "slug": "kev", "title": "Known exploited vulnerabilities", "src": "docs/kev.md", "desc": "CISA KEV matching." },
+      { "slug": "ai-search", "title": "ASIX AI", "src": "docs/ai-search.md", "desc": "Ask questions in plain language." },
+      { "slug": "ai-providers", "title": "AI providers", "src": "docs/ai-providers.md", "desc": "Choose and configure the AI provider." }
+    ]},
+    { "title": "Respond and automate", "blurb": "Playbooks and response actions.", "pages": [
+      { "slug": "playbooks", "title": "Playbooks", "src": "docs/playbooks.md", "desc": "Automate the response to an alert." },
+      { "slug": "playbook-editor", "title": "Playbook editor and registry", "src": "docs/playbook-editor.md", "desc": "Build and manage playbooks." },
+      { "slug": "soar-bundle", "title": "Automation engine VM", "src": "docs/soar-bundle.md", "desc": "Install the engine that runs playbooks." },
+      { "slug": "actions", "title": "Action registry", "src": "docs/actions.md", "desc": "Every action a playbook can run." },
+      { "slug": "integrations", "title": "Integrations and credentials", "src": "docs/integrations.md", "desc": "Connect other products." },
+      { "slug": "enrichment", "title": "Enrichment actions", "src": "docs/enrichment.md", "desc": "VirusTotal and lookup files." },
+      { "slug": "firewall", "title": "Firewall actions", "src": "docs/firewall.md", "desc": "Block traffic from a playbook." },
+      { "slug": "dns-block", "title": "Block a domain on a DNS filter", "src": "docs/dns-block.md", "desc": "Stop machines reaching a bad domain." },
+      { "slug": "identity-actions", "title": "Identity actions (Microsoft Entra ID)", "src": "docs/identity-actions.md", "desc": "Disable users and revoke sessions." },
+      { "slug": "endpoint-response", "title": "Isolate and release a machine", "src": "docs/endpoint-response.md", "desc": "Contain a compromised endpoint." }
+    ]},
+    { "title": "Content and extensions", "blurb": "Content packs, feeds and detection rules.", "pages": [
+      { "slug": "content-packs", "title": "Content packs and the Marketplace", "src": "docs/content-packs.md", "desc": "Install packs of parsers, rules and dashboards." },
+      { "slug": "marketplace-feeds", "title": "Marketplace feeds", "src": "docs/marketplace-feeds.md", "desc": "Signed catalog and parsers in YAML." },
+      { "slug": "sigma-import", "title": "Import Sigma rules", "src": "docs/sigma-import.md", "desc": "Bring in community detection rules." }
+    ]}
+  ]
+}
